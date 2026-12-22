@@ -1,0 +1,19 @@
+{
+  "rows": 100000,
+  "columns": [
+    "Drug",
+    "Demand_Forecast",
+    "Optimal_Stock_Level",
+    "Restocking_Strategy"
+  ],
+  "missing_values_total": 0,
+  "exact_duplicate_rows": 5,
+  "unique_drugs": 4,
+  "unique_restocking_strategies": 3,
+  "demand_forecast_mean": 5489.37218,
+  "demand_forecast_min": 1000,
+  "demand_forecast_max": 9999,
+  "optimal_stock_level_mean": 6270.15532,
+  "optimal_stock_level_min": 1500,
+  "optimal_stock_level_max": 10999
+}
